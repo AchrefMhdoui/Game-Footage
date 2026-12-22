@@ -17,6 +17,13 @@ git push -u origin main
 
 - this one if i got a new video i right click on the footage folder, Open git Bash here and paste it:
 
-git add .
+git add VID NAME.MP4
 git commit -m "Add new clips"
+git push
+
+
+- if you want to delete a video do this code:
+
+git add -A
+git commit -m "Delete video"
 git push
